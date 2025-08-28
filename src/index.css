@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-200;
+  }
+
+  /* Light Brown Theme */
+  .light-brown {
+    @apply bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50;
+  }
+  
+  .light-brown .card {
+    @apply bg-white/90 backdrop-blur-sm border-amber-200/50;
+  }
+  
+  .light-brown .gradient-bg {
+    @apply bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50;
+  }
+
+  .light-brown .btn-primary {
+    @apply bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700;
+  }
+
+  .light-brown .stat-card {
+    @apply bg-gradient-to-br from-white to-amber-50 border-amber-200;
+  }
+
+  /* Sidebar Brown Theme */
+  .light-brown .glass-effect {
+    @apply bg-white/80 backdrop-blur-md border-amber-200/20;
+  }
+
+  .light-brown .nav-item-active {
+    @apply bg-gradient-to-r from-amber-100 to-orange-50 text-amber-700 shadow-lg;
+  }
+
+  .light-brown .nav-item:hover {
+    @apply bg-amber-50/50;
+  }
+
+  /* Text colors for Brown theme */
+  .light-brown h1, .light-brown h2, .light-brown h3 {
+    @apply text-amber-900;
+  }
+
+  .light-brown .text-gray-600 {
+    @apply text-amber-700;
+  }
+
+  .light-brown .text-gray-400 {
+    @apply text-amber-600;
+  }
+
+  /* Graph colors for Brown theme */
+  .light-brown .recharts-line .recharts-line-curve {
+    stroke: #d97706;
+  }
+
+  .light-brown .recharts-bar-rectangle {
+    fill: #f59e0b;
+  }
+
+  /* Light Green Theme */
+  .light-green {
+    @apply bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50;
+  }
+  
+  .light-green .card {
+    @apply bg-white/90 backdrop-blur-sm border-green-200/50;
+  }
+  
+  .light-green .gradient-bg {
+    @apply bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50;
+  }
+
+  .light-green .btn-primary {
+    @apply bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700;
+  }
+
+  .light-green .stat-card {
+    @apply bg-gradient-to-br from-white to-green-50 border-green-200;
+  }
+
+  /* Sidebar Green Theme */
+  .light-green .glass-effect {
+    @apply bg-white/80 backdrop-blur-md border-green-200/20;
+  }
+
+  .light-green .nav-item-active {
+    @apply bg-gradient-to-r from-green-100 to-emerald-50 text-green-700 shadow-lg;
+  }
+
+  .light-green .nav-item:hover {
+    @apply bg-green-50/50;
+  }
+
+  /* Text colors for Green theme */
+  .light-green h1, .light-green h2, .light-green h3 {
+    @apply text-green-900;
+  }
+
+  .light-green .text-gray-600 {
+    @apply text-green-700;
+  }
+
+  .light-green .text-gray-400 {
+    @apply text-green-600;
+  }
+
+  /* Graph colors for Green theme */
+  .light-green .recharts-line .recharts-line-curve {
+    stroke: #059669;
+  }
+
+  .light-green .recharts-bar-rectangle {
+    fill: #10b981;
+  }
+
+  /* Light Blue Theme */
+  .light-blue {
+    @apply bg-gradient-to-br from-blue-50 via-cyan-50 to-sky-50;
+  }
+  
+  .light-blue .card {
+    @apply bg-white/90 backdrop-blur-sm border-blue-200/50;
+  }
+  
+  .light-blue .gradient-bg {
+    @apply bg-gradient-to-br from-blue-50 via-cyan-50 to-sky-50;
+  }
+
+  .light-blue .btn-primary {
+    @apply bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700;
+  }
+
+  .light-blue .stat-card {
+    @apply bg-gradient-to-br from-white to-blue-50 border-blue-200;
+  }
+
+  /* Sidebar Blue Theme */
+  .light-blue .glass-effect {
+    @apply bg-white/80 backdrop-blur-md border-blue-200/20;
+  }
+
+  .light-blue .nav-item-active {
+    @apply bg-gradient-to-r from-blue-100 to-cyan-50 text-blue-700 shadow-lg;
+  }
+
+  .light-blue .nav-item:hover {
+    @apply bg-blue-50/50;
+  }
+
+  /* Text colors for Blue theme */
+  .light-blue h1, .light-blue h2, .light-blue h3 {
+    @apply text-blue-900;
+  }
+
+  .light-blue .text-gray-600 {
+    @apply text-blue-700;
+  }
+
+  .light-blue .text-gray-400 {
+    @apply text-blue-600;
+  }
+
+  /* Graph colors for Blue theme */
+  .light-blue .recharts-line .recharts-line-curve {
+    stroke: #2563eb;
+  }
+
+  .light-blue .recharts-bar-rectangle {
+    fill: #3b82f6;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-100 dark:border-gray-700 backdrop-blur-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-300 px-6 py-3 rounded-xl font-medium transition-all duration-300 border border-gray-200 dark:border-gray-600 shadow-sm hover:shadow-md;
+  }
+
+  .glass-effect {
+    @apply bg-white/80 dark:bg-gray-800/80 backdrop-blur-md border border-white/20 dark:border-gray-700/20;
+  }
+
+  .gradient-bg {
+    @apply bg-gradient-to-br from-primary-50 via-white to-primary-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900;
+  }
+
+  .sidebar-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #d1d5db transparent;
+  }
+
+  .sidebar-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .sidebar-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .sidebar-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #d1d5db;
+    border-radius: 3px;
+  }
+
+  .sidebar-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: #9ca3af;
+  }
+
+  .dark .sidebar-scrollbar {
+    scrollbar-color: #4b5563 transparent;
+  }
+
+  .dark .sidebar-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #4b5563;
+  }
+
+  .dark .sidebar-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: #6b7280;
+  }
+
+  .stat-card {
+    @apply bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700 p-6 transition-all duration-300 hover:shadow-xl hover:scale-105;
+  }
+
+  .nav-item {
+    @apply flex items-center space-x-3 px-4 py-3 rounded-xl transition-all duration-300 hover:bg-gray-50 dark:hover:bg-gray-700/50 hover:scale-105;
+  }
+
+  .nav-item-active {
+    @apply bg-gradient-to-r from-primary-100 to-primary-50 dark:from-primary-900/50 dark:to-primary-800/50 text-primary-700 dark:text-primary-300 shadow-lg;
+  }
+}
